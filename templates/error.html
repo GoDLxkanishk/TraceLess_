@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<main class="error-page"><span class="eyebrow">The Literary Bloom {{ code }}</span><h1>Oops, a little detour.</h1><p>{{ message }}</p><a class="btn" href="{{ url_for('dashboard') if user else url_for('home') }}">Back to safety</a></main>{% endblock %}
